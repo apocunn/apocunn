@@ -77,7 +77,7 @@
   </a>
   <br><br>
   <a href="https://github.com/apocunn">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=apocunn&layout=compact&show_icons=true&locale=ru&bg_color=000000&title_color=20c10e&text_color=188d0b&icon_color=20c10e&border_radius=0&border_color=20c10e&card_width=900" alt="Top Langs" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=apocunn&layout=compact&show_icons=true&locale=ru&bg_color=000000&title_color=20c10e&text_color=188d0b&icon_color=20c10e&border_radius=0&border_color=20c10e&card_width=900&cache_seconds=1800" alt="Top Langs" />
   </a>
 </div>
 
